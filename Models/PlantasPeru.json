@@ -1,0 +1,378 @@
+[
+  {
+    "Nombre": "Papa",
+    "Origen": "Perú",
+    "Especie": "Solanum tuberosum",
+  "AlturaMaxima": "0.6 m",
+  "Notas": "Cultivo milenario, base de la alimentación andina.",
+    "Imagen": "https://saborusa.com.pa/imagesmg/imagenes/5ff3e6a0b703f_potatoes-food-supermarket-agriculture-JG7QGNY.jpg"
+  },
+  {
+    "Nombre": "Maíz",
+    "Origen": "Perú",
+    "Especie": "Zea mays",
+  "AlturaMaxima": "3 m",
+  "Notas": "Planta fundamental en la dieta precolombina.",
+    "Imagen": "https://www.ecovidasolar.es/modules/dbdiccionario/views/img/post/maiz-zea-mays.jpg"
+  },
+  {
+    "Nombre": "Quinua",
+    "Origen": "Perú",
+    "Especie": "Chenopodium quinoa",
+  "AlturaMaxima": "2 m",
+  "Notas": "Grano andino de alto valor nutricional.",
+    "Imagen": "https://inkanat.pe/wp-content/uploads/2021/01/img-quinoa.jpg"
+  },
+  {
+    "Nombre": "Tarwi",
+    "Origen": "Perú",
+    "Especie": "Lupinus mutabilis",
+  "AlturaMaxima": "2.5 m",
+  "Notas": "Leguminosa andina rica en proteínas.",
+    "Imagen": "https://upload.wikimedia.org/wikipedia/commons/8/83/Peruvian_Field_Lupines.jpg"
+  },
+  {
+    "Nombre": "Olluco",
+    "Origen": "Perú",
+    "Especie": "Ullucus tuberosus",
+  "AlturaMaxima": "0.5 m",
+  "Notas": "Tubérculo colorido y nutritivo.",
+    "Imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVTU32MNERGxdgqq-K-antndsNzp8BnPt_f5pZFGlYcJVtFatiTkU92VBszS3g7K7Y7Qywt6VEhcBODHIyTiSnOA"
+  },
+  {
+    "Nombre": "Mashua",
+    "Origen": "Perú",
+    "Especie": "Tropaeolum tuberosum",
+  "AlturaMaxima": "2 m",
+  "Notas": "Tubérculo andino de sabor picante.",
+    "Imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNmqx39U6y2i5zsmwXOPo7PaK6_Z5Zm_adZ1u3k9kavQl-MjQoNNsU9rtfjjD-9X0UeJ9xxm7BSPGZXbswFk9eCQ"
+  },
+  {
+    "Nombre": "Yacón",
+    "Origen": "Perú",
+    "Especie": "Smallanthus sonchifolius",
+  "AlturaMaxima": "2.5 m",
+  "Notas": "Raíz dulce y jugosa, usada como alimento y medicina.",
+    "Imagen": "https://upload.wikimedia.org/wikipedia/commons/7/78/Yacon.jpg"
+  },
+  {
+    "Nombre": "Cañihua",
+    "Origen": "Perú",
+    "Especie": "Chenopodium pallidicaule",
+  "AlturaMaxima": "0.7 m",
+  "Notas": "Grano andino resistente al frío.",
+    "Imagen": "https://th.bing.com/th/id/R.c74ebc60fcfe46a91d1e304f7b21d0eb?rik=H6r6kSwQcVvhxQ&pid=ImgRaw&r=0"
+  },
+  {
+    "Nombre": "Kiwicha",
+    "Origen": "Perú",
+    "Especie": "Amaranthus caudatus",
+  "AlturaMaxima": "2.5 m",
+  "Notas": "Semilla andina rica en proteínas.",
+    "Imagen": "https://gardenbeast.com/wp-content/uploads/2021/03/Amaranthus-Caudatus-flowers.jpg"
+  },
+  {
+    "Nombre": "Coca",
+    "Origen": "Perú",
+    "Especie": "Erythroxylum coca",
+  "AlturaMaxima": "3 m",
+  "Notas": "Planta sagrada de los Andes.",
+    "Imagen": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Erythroxylum_novogranatense_var._Novogranatense_%28retouched%29.jpg"
+  },
+  {
+    "Nombre": "Maca",
+    "Origen": "Perú",
+    "Especie": "Lepidium meyenii",
+    "AlturaMaxima": "0.2 m",
+    "Notas": "Raíz andina energizante.",
+      "Imagen": "https://alchetron.com/cdn/lepidium-meyenii-2ee28b33-c73b-499d-8649-139fd9f958b-resize-750.jpeg"
+  },
+  {
+    "Nombre": "Camote",
+    "Origen": "Perú",
+    "Especie": "Ipomoea batatas",
+    "AlturaMaxima": "0.3 m",
+    "Notas": "Tubérculo dulce y versátil.",
+      "Imagen": "https://www.picturethisai.com/wiki-image/1080/154214756469702658.jpeg"
+  },
+  {
+    "Nombre": "Aguaymanto",
+    "Origen": "Perú",
+    "Especie": "Physalis peruviana",
+    "AlturaMaxima": "1 m",
+    "Notas": "Fruto pequeño y dulce, conocido como goldenberry.",
+      "Imagen": "https://upload.wikimedia.org/wikipedia/commons/8/87/Uchuva_2005.jpg"
+  },
+  {
+    "Nombre": "Chirimoya",
+    "Origen": "Perú",
+    "Especie": "Annona cherimola",
+    "AlturaMaxima": "7 m",
+    "Notas": "Fruta de pulpa cremosa y dulce.",
+      "Imagen": "https://inaturalist-open-data.s3.amazonaws.com/photos/9826086/original.jpeg"
+  },
+  {
+    "Nombre": "Lucuma",
+    "Origen": "Perú",
+    "Especie": "Pouteria lucuma",
+    "AlturaMaxima": "20 m",
+    "Notas": "Fruta andina de sabor único, usada en postres.",
+      "Imagen": "https://s1.elespanol.com/2020/10/26/ciencia/nutricion/fruta-frutas-superalimentos_531209049_163611377_1706x1280.jpg"
+  },
+  {
+    "Nombre": "Granadilla",
+    "Origen": "Perú",
+    "Especie": "Passiflora ligularis",
+    "AlturaMaxima": "5 m",
+    "Notas": "Fruta tropical de sabor suave.",
+      "Imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Passiflora_ligularis_%2814642851748%29.jpg/640px-Passiflora_ligularis_%2814642851748%29.jpg"
+  },
+  {
+    "Nombre": "Camu camu",
+    "Origen": "Perú",
+    "Especie": "Myrciaria dubia",
+    "AlturaMaxima": "3 m",
+    "Notas": "Fruto amazónico con alto contenido de vitamina C.",
+      "Imagen": "https://us.olivetreepeople.com/cdn/shop/files/CamuCamu.jpg?v=1726216517"
+  },
+  {
+    "Nombre": "Sacha inchi",
+    "Origen": "Perú",
+    "Especie": "Plukenetia volubilis",
+    "AlturaMaxima": "2 m",
+    "Notas": "Planta amazónica rica en omega 3.",
+  "Imagen": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Plukenetia_volubilis.JPG"
+  },
+  {
+    "Nombre": "Guayusa",
+    "Origen": "Perú",
+    "Especie": "Ilex guayusa",
+    "AlturaMaxima": "6 m",
+    "Notas": "Planta amazónica usada para infusiones energéticas.",
+  "Imagen": "https://upload.wikimedia.org/wikipedia/commons/f/f9/View_of_Ilex_guayusa_from_above.jpg"
+  },
+  {
+    "Nombre": "Cocona",
+    "Origen": "Perú",
+    "Especie": "Solanum sessiliflorum",
+    "AlturaMaxima": "2 m",
+    "Notas": "Fruto amazónico de sabor ácido.",
+      "Imagen": "https://upload.wikimedia.org/wikipedia/commons/2/21/Solanum_sessiliflorum_1.jpg"
+  },
+  {
+    "Nombre": "Ñuña",
+    "Origen": "Perú",
+    "Especie": "Phaseolus vulgaris",
+    "AlturaMaxima": "0.5 m",
+    "Notas": "Variedad de frijol andino que revienta al tostarlo.",
+      "Imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Bruine_boon_Noordhollandse_Bruine_%28Phaseolus_vulgaris%29.jpg/330px-Bruine_boon_Noordhollandse_Bruine_%28Phaseolus_vulgaris%29.jpg"
+  },
+  {
+    "Nombre": "Pacae",
+    "Origen": "Perú",
+    "Especie": "Inga feuilleei",
+    "AlturaMaxima": "18 m",
+    "Notas": "Árbol frutal de vaina comestible.",
+      "Imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR18Rks2HF_ToIru25OufZuvzGivlHwdsw4Qw&s"
+  },
+  {
+    "Nombre": "Tumbo",
+    "Origen": "Perú",
+    "Especie": "Passiflora tarminiana",
+    "AlturaMaxima": "5 m",
+    "Notas": "Fruta andina de sabor ácido.",
+      "Imagen": "https://upload.wikimedia.org/wikipedia/commons/1/19/Starr_050817-3818_Passiflora_tarminiana.jpg"
+  },
+  {
+    "Nombre": "Choclo",
+    "Origen": "Perú",
+    "Especie": "Zea mays amylacea",
+    "AlturaMaxima": "2.5 m",
+    "Notas": "Variedad de maíz de granos grandes.",
+      "Imagen": "https://png.pngtree.com/thumb_back/fw800/background/20230529/pngtree-maize-corns-zea-mays-var-amylacea-photo-image_2747143.jpg"
+  },
+  {
+    "Nombre": "Huacatay",
+    "Origen": "Perú",
+    "Especie": "Tagetes minuta",
+    "AlturaMaxima": "1.5 m",
+    "Notas": "Hierba aromática usada en la cocina peruana.",
+      "Imagen": "https://th.bing.com/th/id/R.4c7ea056620ab573c717cb2771d60ef6?rik=Rqr%2b9ARON2wuzA&pid=ImgRaw&r=0"
+  },
+  {
+    "Nombre": "Paico",
+    "Origen": "Perú",
+    "Especie": "Dysphania ambrosioides",
+    "AlturaMaxima": "1.2 m",
+    "Notas": "Hierba medicinal y culinaria.",
+      "Imagen": "https://th.bing.com/th/id/R.2e8d186f416acca6bda96bafd3f67748?rik=h8qoEOBkDN%2f%2fGA&pid=ImgRaw&r=0"
+  },
+  {
+    "Nombre": "Molle",
+    "Origen": "Perú",
+    "Especie": "Schinus molle",
+    "AlturaMaxima": "15 m",
+  "Notas": "Árbol aromático, fuente de 'pimienta rosa'.",
+      "Imagen": "https://innocentiemangonipiante.it/wp-content/themes/yootheme/cache/4f/1642697896-scaled-4fee11e0.jpeg"
+  },
+  {
+    "Nombre": "Ciruelo de fraile",
+    "Origen": "Perú",
+    "Especie": "Prunus salicifolia",
+    "AlturaMaxima": "10 m",
+    "Notas": "Árbol frutal andino.",
+      "Imagen": "https://cdn11.bigcommerce.com/s-5mvrqhbm/images/stencil/1280x1280/products/204/231844/capulin_cherry_350__44114.1745102896.jpg?c=2"
+  },
+  {
+    "Nombre": "Capulí",
+    "Origen": "Perú",
+    "Especie": "Prunus serotina",
+    "AlturaMaxima": "15 m",
+    "Notas": "Árbol frutal de frutos pequeños y dulces.",
+      "Imagen": "https://www.gardenia.net/wp-content/uploads/2023/04/n1roJ8obIBogbvSdyqiQOaTYf38tRq4qdriUnSJz-780x520.webp"
+  },
+  {
+    "Nombre": "Guaba",
+    "Origen": "Perú",
+    "Especie": "Inga edulis",
+    "AlturaMaxima": "30 m",
+    "Notas": "Árbol amazónico de vaina comestible.",
+      "Imagen": "https://ecosdelbosque.com/sites/default/files/styles/specie_slider/public/2024-06/Inga_edulis_11.jpg?itok=QpuydjK7"
+  },
+  {
+    "Nombre": "Camu camu",
+    "Origen": "Perú",
+    "Especie": "Myrciaria dubia",
+    "AlturaMaxima": "3 m",
+    "Notas": "Fruto amazónico con alto contenido de vitamina C.",
+      "Imagen": "https://inkanat.pe/wp-content/uploads/2021/01/img-camui-camu.jpg"
+  },
+  {
+    "Nombre": "Guayaba",
+    "Origen": "Perú",
+    "Especie": "Psidium guajava",
+    "AlturaMaxima": "10 m",
+    "Notas": "Fruta tropical dulce y aromática.",
+      "Imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Psidium_guajava2952420494.jpg/250px-Psidium_guajava2952420494.jpg"
+  },
+  {
+    "Nombre": "Palta",
+    "Origen": "Perú",
+    "Especie": "Persea americana",
+    "AlturaMaxima": "20 m",
+    "Notas": "Fruto cremoso y nutritivo.",
+      "Imagen": "https://static.inaturalist.org/photos/188938346/large.jpg"
+  },
+  {
+    "Nombre": "Ciruelo",
+    "Origen": "Perú",
+    "Especie": "Prunus domestica",
+    "AlturaMaxima": "6 m",
+    "Notas": "Árbol frutal de frutos jugosos.",
+      "Imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fruits_Prunus_domestica.jpg/1200px-Fruits_Prunus_domestica.jpg"
+  },
+  {
+    "Nombre": "Níspero",
+    "Origen": "Perú",
+    "Especie": "Eriobotrya japonica",
+    "AlturaMaxima": "10 m",
+    "Notas": "Fruta dulce y jugosa.",
+      "Imagen": "https://static.inaturalist.org/photos/1166692/large.JPG"
+  },
+  {
+    "Nombre": "Zapallo",
+    "Origen": "Perú",
+    "Especie": "Cucurbita maxima",
+    "AlturaMaxima": "0.8 m",
+    "Notas": "Calabaza andina de gran tamaño.",
+      "Imagen": "https://conecte.es/media/com_concibe/images/big/Cucurbita%20maxima.jpg"
+  },
+  {
+    "Nombre": "Pepino dulce",
+    "Origen": "Perú",
+    "Especie": "Solanum muricatum",
+    "AlturaMaxima": "1.2 m",
+    "Notas": "Fruta andina de sabor suave.",
+      "Imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Solanum_muricatum_R.H._%285%29.jpg/250px-Solanum_muricatum_R.H._%285%29.jpg"
+  },
+  {
+    "Nombre": "Chayote",
+    "Origen": "Perú",
+    "Especie": "Sechium edule",
+    "AlturaMaxima": "12 m",
+    "Notas": "Fruto comestible de sabor neutro.",
+      "Imagen": "https://upload.wikimedia.org/wikipedia/commons/d/de/Sechium_edule_dsc07767.jpg"
+  },
+  {
+    "Nombre": "Ají amarillo",
+    "Origen": "Perú",
+    "Especie": "Capsicum baccatum",
+    "AlturaMaxima": "1.5 m",
+    "Notas": "Ají típico de la gastronomía peruana.",
+      "Imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Capsicum_baccatum.jpg/250px-Capsicum_baccatum.jpg"
+  },
+  {
+    "Nombre": "Ají limo",
+    "Origen": "Perú",
+    "Especie": "Capsicum chinense",
+    "AlturaMaxima": "1 m",
+    "Notas": "Ají picante usado en ceviches.",
+      "Imagen": "https://upload.wikimedia.org/wikipedia/commons/d/da/Habanero_chile_-_fruits_%28aka%29.jpg"
+  },
+  {
+    "Nombre": "Ají panca",
+    "Origen": "Perú",
+    "Especie": "Capsicum chinense",
+    "AlturaMaxima": "1.2 m",
+    "Notas": "Ají de sabor ahumado y color oscuro.",
+      "Imagen": "https://upload.wikimedia.org/wikipedia/commons/d/da/Habanero_chile_-_fruits_%28aka%29.jpg"
+  },
+  {
+    "Nombre": "Ají rocoto",
+    "Origen": "Perú",
+    "Especie": "Capsicum pubescens",
+    "AlturaMaxima": "2 m",
+    "Notas": "Ají andino de sabor intenso.",
+      "Imagen": "https://upload.wikimedia.org/wikipedia/commons/b/b1/01_rocoto_perupair.jpg"
+  },
+  {
+    "Nombre": "Camu camu",
+    "Origen": "Perú",
+    "Especie": "Myrciaria dubia",
+    "AlturaMaxima": "3 m",
+    "Notas": "Fruto amazónico con alto contenido de vitamina C.",
+      "Imagen": "https://siagroexport.com/wp-content/uploads/2015/09/camu-camu-myrciaria-dubia1.jpg"
+  },
+  {
+    "Nombre": "Cocona",
+    "Origen": "Perú",
+    "Especie": "Solanum sessiliflorum",
+    "AlturaMaxima": "2 m",
+    "Notas": "Fruto amazónico de sabor ácido.",
+      "Imagen": "https://thumbs.dreamstime.com/b/fruto-de-coco-o-solanum-sessiliflorum-utilizados-en-diversos-alimentos-el-cocona-frutal-es-un-tropical-utilizado-la-cocci%C3%B3n-364169285.jpg"
+  },
+  {
+    "Nombre": "Guaba",
+    "Origen": "Perú",
+    "Especie": "Inga edulis",
+    "AlturaMaxima": "30 m",
+    "Notas": "Árbol amazónico de vaina comestible.",
+      "Imagen": "https://ecosdelbosque.com/sites/default/files/styles/specie_slider/public/2024-06/Inga_edulis_11.jpg?itok=QpuydjK7"
+  },
+  {
+    "Nombre": "Yuca",
+    "Origen": "Perú",
+    "Especie": "Manihot esculenta",
+    "AlturaMaxima": "3 m",
+    "Notas": "Raíz comestible básica en la Amazonía.",
+      "Imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3q-bq_yawJ3UyqrKAuxit-8zEvxI-prKP8g&s"
+  },
+  {
+    "Nombre": "Camu camu",
+    "Origen": "Perú",
+    "Especie": "Myrciaria dubia",
+    "AlturaMaxima": "3 m",
+    "Notas": "Fruto amazónico con alto contenido de vitamina C.",
+      "Imagen": "https://inkanat.pe/wp-content/uploads/2021/01/img-camui-camu.jpg"
+  }
+]
